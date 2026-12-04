@@ -1,4 +1,4 @@
-module github.com/jxo-me/gdb-adapter
+module github.com/mkrss/gdb-adapter
 
 go 1.26.0
 
