@@ -2,9 +2,9 @@ package gdbadapter
 
 import (
 	"context"
-	"fmt"
-	"github.com/gogf/gf/v2/os/glog"
 	"sync/atomic"
+
+	"github.com/gogf/gf/v2/os/glog"
 )
 
 // Logger is the implementation for a Logger using golang log.
@@ -67,5 +67,5 @@ func (l *Logger) LogPolicy(policy map[string][][]string) {
 }
 
 func (l *Logger) LogError(err error, msg ...string) {
-	l.Log.Errorf(l.Ctx, fmt.Sprintf("error: %s, msg: %s", err.Error(), msg))
+	l.Log.Errorf(l.Ctx, "error: %s, msg: %s", err.Error(), msg)
 }
