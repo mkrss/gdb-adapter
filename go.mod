@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/casbin/casbin/v2 v2.135.0
-	github.com/gogf/gf/contrib/drivers/mysql/v2 v2.10.6
+	github.com/gogf/gf/contrib/drivers/mysql/v2 v2.10.7
 	github.com/gogf/gf/v2 v2.10.7
 	github.com/stretchr/testify v1.12.1
 )
